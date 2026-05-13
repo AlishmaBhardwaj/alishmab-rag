@@ -1,0 +1,22 @@
+{
+  "name": "rag-scripts",
+  "version": "1.0.0",
+  "description": "Test scripts for Career RAG project",
+  "type": "module",
+  "scripts": {
+    "test:embeddings": "AWS_PROFILE=personal npx ts-node --esm test-embeddings.ts",
+    "test:llm": "AWS_PROFILE=personal npx ts-node --esm test-llm.ts",
+    "test:opensearch": "AWS_PROFILE=personal npx ts-node --esm test-opensearch.ts"
+  },
+  "devDependencies": {
+    "@types/aws4": "^1.11.6",
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@aws-sdk/client-bedrock-runtime": "^3.0.0",
+    "@aws-sdk/credential-providers": "^3.1041.0",
+    "aws4": "^1.13.2"
+  }
+}
